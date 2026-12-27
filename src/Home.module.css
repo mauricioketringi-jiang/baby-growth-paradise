@@ -1,0 +1,62 @@
+.hero {
+  background: #e2f2e4 url(/meadow.svg) no-repeat right bottom/auto 100%;
+  border-radius: 26px;
+  padding: 34px 38px;
+  min-height: 236px;
+  display: flex;
+  align-items: center;
+}
+.hero > div {
+  max-width: 56%;
+}
+.hero h1 {
+  margin: 10px 0;
+  font-size: clamp(24px, 2.3vw, 35px);
+  color: #224f40;
+}
+.hero p {
+  margin: 0 0 18px;
+}
+.days {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  font-size: 13px;
+  color: #667d74;
+  margin-top: 20px;
+}
+.days span {
+  display: grid;
+  place-items: center;
+  background: #f2f5ef;
+  border-radius: 50%;
+  width: 31px;
+  height: 31px;
+  margin-top: 7px;
+}
+.days .done {
+  background: #348568;
+  color: white;
+}
+@media (max-width: 1150px) {
+  .hero {
+    background-size: 52% auto;
+  }
+}
+@media (max-width: 650px) {
+  .hero {
+    padding: 22px;
+    min-height: 250px;
+    align-items: flex-start;
+    background-size: 70% auto;
+  }
+  .hero > div {
+    max-width: 100%;
+  }
+  .hero h1 {
+    font-size: 22px;
+  }
+  .hero p {
+    font-size: 13px;
+  }
+}

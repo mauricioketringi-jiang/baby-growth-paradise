@@ -1,0 +1,32 @@
+[
+  {
+    "name": "The Very Hungry Caterpillar",
+    "author": "Eric Carle",
+    "publisher": "World of Eric Carle",
+    "isbn": "9780399226908",
+    "category": "自然认知",
+    "goal": "跟踪毛毛虫的变化，按先后描述画面。",
+    "guide": "让孩子在每次翻页前猜一猜下一次变化，最后回到开头比一比。",
+    "url": "https://www.penguinrandomhouse.com/books/301943/the-very-hungry-caterpillar-by-eric-carle/9780399226908/"
+  },
+  {
+    "name": "Where's Spot?",
+    "author": "Eric Hill",
+    "publisher": "Warne",
+    "isbn": "9780399240461",
+    "category": "方位探索",
+    "goal": "用寻找小狗的过程练习位置词。",
+    "guide": "指一处藏身地，等待孩子猜测，轮流说里面和旁边。",
+    "url": "https://www.penguinrandomhouse.com/books/336349/wheres-spot-color-by-eric-hill-illustrated-by-eric-hill/9780399240461/"
+  },
+  {
+    "name": "Merry Christmas, Spot!",
+    "author": "Eric Hill",
+    "publisher": "Warne",
+    "isbn": "9780241686348",
+    "category": "家庭节日",
+    "goal": "认识节日场景，练习说出人物动作。",
+    "guide": "观察小狗的表情，把书中准备活动和家里的庆祝方式联系起来。",
+    "url": "https://www.penguinrandomhouse.com/books/299224/merry-christmas-spot-by-eric-hill-illustrated-by-eric-hill/"
+  }
+]

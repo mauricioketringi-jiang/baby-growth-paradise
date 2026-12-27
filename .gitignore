@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+*.zip
+成长备份-*
+.env*
+screenshots/
+.DS_Store
+stability-*.jsonl
+baby-growth-backup-*

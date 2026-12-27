@@ -1,0 +1,371 @@
+[
+  {
+    "id": "m0",
+    "name": "留意他人的不适",
+    "method": "家人自然流露难过时，留意孩子是否停下来关注",
+    "domain": "社交情绪",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "示范回应，允许先在一旁观看"
+  },
+  {
+    "id": "m1",
+    "name": "陌生情境看家长",
+    "method": "遇到新玩具时看看孩子是否观察你的表情",
+    "domain": "社交情绪",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "示范回应，允许先在一旁观看"
+  },
+  {
+    "id": "m2",
+    "name": "指出书中事物",
+    "method": "共读时问问小猫在哪里",
+    "domain": "语言沟通",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m3",
+    "name": "两个词连用",
+    "method": "想继续游戏时听听会不会说还要球等短语",
+    "domain": "语言沟通",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m4",
+    "name": "指出至少两个身体部位",
+    "method": "洗脸时请他找鼻子和耳朵",
+    "domain": "语言沟通",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m5",
+    "name": "使用多种手势",
+    "method": "告别时留意是否还会飞吻等动作",
+    "domain": "语言沟通",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m6",
+    "name": "双手分工",
+    "method": "一手扶盒子一手取大积木",
+    "domain": "精细动作",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "慢动作示范，给孩子自己操作的时间"
+  },
+  {
+    "id": "m7",
+    "name": "尝试操作玩具机关",
+    "method": "提供无电池仓风险的适龄大按钮玩具",
+    "domain": "认知学习",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "先等待，再只提示第一步"
+  },
+  {
+    "id": "m8",
+    "name": "组合两种玩具",
+    "method": "看看小熊会不会坐上玩具车",
+    "domain": "认知学习",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "先等待，再只提示第一步"
+  },
+  {
+    "id": "m9",
+    "name": "踢球",
+    "method": "空地放大软球看脚的动作",
+    "domain": "大运动",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "留出安全空间，不催促模仿"
+  },
+  {
+    "id": "m10",
+    "name": "跑动",
+    "method": "在封闭平地观察自然小跑",
+    "domain": "大运动",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "留出安全空间，不催促模仿"
+  },
+  {
+    "id": "m11",
+    "name": "迈步走上几级台阶",
+    "method": "日常上下楼全程贴身保护，可扶手，勿专门测试",
+    "domain": "大运动",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "留出安全空间，不催促模仿"
+  },
+  {
+    "id": "m12",
+    "name": "用勺进食",
+    "method": "坐稳用餐时看舀取动作",
+    "domain": "生活自理",
+    "age": 24,
+    "source": "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "tip": "把任务分段，只帮最难的一步"
+  },
+  {
+    "id": "m13",
+    "name": "在同伴旁玩且偶尔一起玩",
+    "method": "在熟悉的游戏区观察是否加入片刻",
+    "domain": "社交情绪",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "示范回应，允许先在一旁观看"
+  },
+  {
+    "id": "m14",
+    "name": "主动展示本领",
+    "method": "搭好积木后是否招呼你来看",
+    "domain": "社交情绪",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "示范回应，允许先在一旁观看"
+  },
+  {
+    "id": "m15",
+    "name": "提醒后参与常规",
+    "method": "收玩具时看看是否响应",
+    "domain": "生活自理",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "把任务分段，只帮最难的一步"
+  },
+  {
+    "id": "m16",
+    "name": "词汇约五十个",
+    "method": "跨日记下常说的词，无需一次考问",
+    "domain": "语言沟通",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m17",
+    "name": "词组中出现动作词",
+    "method": "经过公园时听听是否说小狗跑等",
+    "domain": "语言沟通",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m18",
+    "name": "说出图中名称",
+    "method": "指着熟悉图片问这是什么",
+    "domain": "语言沟通",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m19",
+    "name": "使用人称词",
+    "method": "聊天时留意我或我们等词",
+    "domain": "语言沟通",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m20",
+    "name": "假装游戏",
+    "method": "观察是否假装给娃娃喂饭",
+    "domain": "认知学习",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "先等待，再只提示第一步"
+  },
+  {
+    "id": "m21",
+    "name": "解决简单问题",
+    "method": "玩具被布挡住时看孩子怎样取出",
+    "domain": "认知学习",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "先等待，再只提示第一步"
+  },
+  {
+    "id": "m22",
+    "name": "跟随两步指令",
+    "method": "请他拿起熊再放到垫上",
+    "domain": "认知学习",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "先等待，再只提示第一步"
+  },
+  {
+    "id": "m23",
+    "name": "认识至少一种颜色",
+    "method": "请从两色大积木里指出红色",
+    "domain": "认知学习",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "先等待，再只提示第一步"
+  },
+  {
+    "id": "m24",
+    "name": "手腕旋转",
+    "method": "观察转动牢固玩具旋钮",
+    "domain": "精细动作",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "慢动作示范，给孩子自己操作的时间"
+  },
+  {
+    "id": "m25",
+    "name": "脱下部分衣物",
+    "method": "看换衣时如何脱下敞开的外套",
+    "domain": "生活自理",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "把任务分段，只帮最难的一步"
+  },
+  {
+    "id": "m26",
+    "name": "双脚跳起",
+    "method": "在平地观察是否两脚一起离地",
+    "domain": "大运动",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "留出安全空间，不催促模仿"
+  },
+  {
+    "id": "m27",
+    "name": "逐页翻书",
+    "method": "共读时让孩子掌握翻页节奏",
+    "domain": "精细动作",
+    "age": 30,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "慢动作示范，给孩子自己操作的时间"
+  },
+  {
+    "id": "m28",
+    "name": "分开后十分钟内慢慢平静",
+    "method": "向熟悉的照护人了解日常交接表现，无需刻意分离",
+    "domain": "社交情绪",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "示范回应，允许先在一旁观看"
+  },
+  {
+    "id": "m29",
+    "name": "注意并加入同伴",
+    "method": "在自由活动时观察主动靠近和互动",
+    "domain": "社交情绪",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "示范回应，允许先在一旁观看"
+  },
+  {
+    "id": "m30",
+    "name": "对话来回至少两轮",
+    "method": "围绕喜欢的玩具交谈并留出等待时间",
+    "domain": "语言沟通",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m31",
+    "name": "主动提问",
+    "method": "散步时留意谁、哪里、为什么等问句",
+    "domain": "语言沟通",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m32",
+    "name": "说出画面中的动作",
+    "method": "问问画中的人正在做什么",
+    "domain": "语言沟通",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m33",
+    "name": "说出自己的名字",
+    "method": "玩介绍游戏时问怎么称呼你",
+    "domain": "语言沟通",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m34",
+    "name": "多数时候别人能听懂",
+    "method": "和熟悉及较少接触的成人交流后了解情况",
+    "domain": "语言沟通",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "重复孩子的话并自然多说一个词"
+  },
+  {
+    "id": "m35",
+    "name": "看示范后画圆",
+    "method": "成人用粗笔画圈再让孩子试",
+    "domain": "认知学习",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "先等待，再只提示第一步"
+  },
+  {
+    "id": "m36",
+    "name": "提醒后避开烫物",
+    "method": "只回顾日常安全提醒，绝不接近热源测试",
+    "domain": "认知学习",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "先等待，再只提示第一步"
+  },
+  {
+    "id": "m37",
+    "name": "把物品串连起来",
+    "method": "只观察适龄一体式短硬杆大环玩具，不用绳和小珠",
+    "domain": "精细动作",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "慢动作示范，给孩子自己操作的时间"
+  },
+  {
+    "id": "m38",
+    "name": "自己穿部分衣物",
+    "method": "换衣时提供宽松外套",
+    "domain": "生活自理",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "把任务分段，只帮最难的一步"
+  },
+  {
+    "id": "m39",
+    "name": "用叉子吃东西",
+    "method": "用餐坐稳后在成人近旁使用幼儿钝叉",
+    "domain": "生活自理",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "tip": "把任务分段，只帮最难的一步"
+  },
+  {
+    "id": "m40",
+    "name": "双脚跳的日常变化",
+    "method": "延续30月龄观察，留意平地轻跳后怎样站稳",
+    "domain": "大运动",
+    "age": 36,
+    "source": "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "tip": "留出安全空间，不催促模仿"
+  }
+]

@@ -1,0 +1,122 @@
+.recipe > [role="img"] {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 15px;
+  margin-bottom: 12px;
+}
+.recipe > [role="img"] {
+  aspect-ratio: 1;
+}
+.mealrow,
+.flash {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(148px, 1fr));
+  gap: 8px;
+}
+.mealrow select {
+  padding-inline: 5px;
+}
+.mini img {
+  width: 85px;
+  height: 78px;
+  object-fit: cover;
+  float: right;
+  margin-left: 10px;
+}
+.event {
+  border-left: 3px solid #c1ded2;
+  padding: 12px;
+  margin: 12px 0;
+  break-inside: avoid;
+}
+.event img {
+  display: block;
+  margin-top: 8px;
+}
+.flash div {
+  border: 1px dashed #91a599;
+  display: grid;
+  place-items: center;
+  min-height: 140px;
+  border-radius: 12px;
+  font-size: 24px;
+  background: #fff;
+}
+.flash span {
+  font-size: 54px;
+}
+.printOnly {
+  display: none;
+}
+a {
+  color: #236a52;
+}
+@page {
+  size: A4 portrait;
+  margin: 12mm;
+}
+@media print {
+  body:has(.printing) *:not(:has(.printing)):not(.printing):not(.printing *) {
+    display: none !important;
+  }
+  body:has(.printing) .noPrint {
+    display: none !important;
+  }
+  body:has(.printing),
+  body:has(.printing) main {
+    margin: 0;
+    padding: 0;
+    background: white;
+    font-size: 10pt;
+    display: block;
+    overflow: visible;
+  }
+  body:has(.printing) :has(.printing) {
+    display: block !important;
+    overflow: visible;
+  }
+  .printOnly {
+    display: block;
+  }
+  .printing article,
+  .printing .paper {
+    padding: 5px;
+    margin: 5px 0;
+    break-inside: avoid;
+    box-shadow: none;
+  }
+  .mealrow {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  .mealrow label {
+    margin: 3px;
+  }
+  .flash {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2mm;
+  }
+  .flash div {
+    height: 57mm;
+    break-inside: avoid;
+    print-color-adjust: exact;
+  }
+  .printing img {
+    max-height: 50mm;
+  }
+}
+@media (max-width: 768px) {
+  .mealrow {
+    grid-template-columns: 1fr 1fr;
+  }
+  .mobileMore {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .recipe > [role="img"] {
+    max-width: 300px;
+    margin-inline: auto;
+  }
+  nav {
+    overflow: hidden;
+  }
+}
